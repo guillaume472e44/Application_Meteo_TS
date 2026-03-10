@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "target": "esnext",
+    "noEmitOnError": true,
+    "strict": true
+  },
+  // files permet de cibler uniquement un ou plusieurs fichiers
+  "files": ["src/script.ts"]
+  // include ou exclude permet de cibler un dossier ou un fichier
+  // "include": ["src"],
+  // "exclude": ["src/analytics.js"]
+}
